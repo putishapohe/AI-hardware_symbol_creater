@@ -1,0 +1,16 @@
+2025-07-30 21:46:09,227 - INFO - --- Processing: TPS54331DDA ---
+2025-07-30 21:46:10,312 - INFO - Sending API request for TPS54331DDA to https://api.mouser.com/api/v1/search/partsearch
+2025-07-30 21:46:10,864 - ERROR - HTTP Error for TPS54331DDA: Client error '404 Not Found' for url 'https://api.mouser.com/api/v1/search/partsearch?apiKey=0cbe44fc-5247-45d8-945d-7f35d3fb947b'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2025-07-30 21:46:10,871 - INFO - --- Processing: STM32F407VGT6 ---
+2025-07-30 21:46:11,795 - INFO - Sending API request for STM32F407VGT6 to https://api.mouser.com/api/v1/search/partsearch
+2025-07-30 21:46:12,293 - ERROR - HTTP Error for STM32F407VGT6: Client error '404 Not Found' for url 'https://api.mouser.com/api/v1/search/partsearch?apiKey=0cbe44fc-5247-45d8-945d-7f35d3fb947b'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2025-07-30 21:46:12,299 - INFO - --- Processing: NRF52832-QFAA-R ---
+2025-07-30 21:46:13,250 - INFO - Sending API request for NRF52832-QFAA-R to https://api.mouser.com/api/v1/search/partsearch
+2025-07-30 21:46:13,774 - ERROR - HTTP Error for NRF52832-QFAA-R: Client error '404 Not Found' for url 'https://api.mouser.com/api/v1/search/partsearch?apiKey=0cbe44fc-5247-45d8-945d-7f35d3fb947b'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2025-07-30 21:46:13,780 - INFO - --- Processing: NON_EXISTENT_PART_12345 ---
+2025-07-30 21:46:14,722 - INFO - Sending API request for NON_EXISTENT_PART_12345 to https://api.mouser.com/api/v1/search/partsearch
+2025-07-30 21:46:15,261 - ERROR - HTTP Error for NON_EXISTENT_PART_12345: Client error '404 Not Found' for url 'https://api.mouser.com/api/v1/search/partsearch?apiKey=0cbe44fc-5247-45d8-945d-7f35d3fb947b'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404

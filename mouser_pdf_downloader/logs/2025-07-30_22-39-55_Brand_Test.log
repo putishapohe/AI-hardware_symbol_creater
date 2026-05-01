@@ -1,0 +1,70 @@
+2025-07-30 22:39:55,319 - INFO - Reading part numbers from E:\SelfProj\AI EDA\mouser_pdf_downloader\part_numbers.txt
+2025-07-30 22:39:56,358 - INFO - --- Processing: BQ24075RGTR ---
+2025-07-30 22:39:56,358 - INFO - Sending API request for BQ24075RGTR
+2025-07-30 22:39:57,890 - INFO - API Response for BQ24075RGTR: Found Part - BQ24075RGTR, Datasheet URL: ''
+2025-07-30 22:39:57,891 - WARNING - No datasheet URL found for BQ24075RGTR. Skipping download.
+2025-07-30 22:39:57,891 - INFO - --- Processing: STM32F103C8T6 ---
+2025-07-30 22:39:57,891 - INFO - Sending API request for STM32F103C8T6
+2025-07-30 22:39:59,438 - INFO - API Response for STM32F103C8T6: Found Part - STM32F103C8T6, Datasheet URL: ''
+2025-07-30 22:39:59,439 - WARNING - No datasheet URL found for STM32F103C8T6. Skipping download.
+2025-07-30 22:39:59,439 - INFO - --- Processing: AD8232ARZ ---
+2025-07-30 22:39:59,440 - INFO - Sending API request for AD8232ARZ
+2025-07-30 22:40:00,404 - WARNING - No parts found for AD8232ARZ.
+2025-07-30 22:40:00,404 - WARNING - No datasheet URL found for AD8232ARZ. Skipping download.
+2025-07-30 22:40:00,404 - INFO - --- Processing: S32K144HFT0VLLT ---
+2025-07-30 22:40:00,405 - INFO - Sending API request for S32K144HFT0VLLT
+2025-07-30 22:40:01,484 - INFO - API Response for S32K144HFT0VLLT: Found Part - FS32K144HFT0VLLT, Datasheet URL: 'https://www.mouser.com/datasheet/2/302/S32K_DS-1358565.pdf'
+2025-07-30 22:40:01,485 - INFO - Using Playwright to handle download from: https://www.mouser.com/datasheet/2/302/S32K_DS-1358565.pdf
+2025-07-30 22:40:14,188 - INFO - Playwright captured download and saved it to E:\SelfProj\AI EDA\mouser_pdf_downloader\downloaded_pdfs\S32K144HFT0VLLT.pdf
+2025-07-30 22:40:14,462 - INFO - --- Processing: IRF540N ---
+2025-07-30 22:40:14,462 - INFO - Sending API request for IRF540N
+2025-07-30 22:40:15,673 - INFO - API Response for IRF540N: Found Part - IRF540N, Datasheet URL: ''
+2025-07-30 22:40:15,674 - WARNING - No datasheet URL found for IRF540N. Skipping download.
+2025-07-30 22:40:15,674 - INFO - --- Processing: ATMEGA328P-AU ---
+2025-07-30 22:40:15,674 - INFO - Sending API request for ATMEGA328P-AU
+2025-07-30 22:40:16,935 - INFO - API Response for ATMEGA328P-AU: Found Part - ATMEGA328P-AU, Datasheet URL: 'https://www.mouser.com/datasheet/2/268/Atmel_7810_Automotive_Microcontrollers_ATmega328P_-3499768.pdf'
+2025-07-30 22:40:16,935 - INFO - Using Playwright to handle download from: https://www.mouser.com/datasheet/2/268/Atmel_7810_Automotive_Microcontrollers_ATmega328P_-3499768.pdf
+2025-07-30 22:40:32,661 - INFO - Playwright captured download and saved it to E:\SelfProj\AI EDA\mouser_pdf_downloader\downloaded_pdfs\ATMEGA328P-AU.pdf
+2025-07-30 22:40:32,920 - INFO - --- Processing: NCP1117ST50T3G ---
+2025-07-30 22:40:32,920 - INFO - Sending API request for NCP1117ST50T3G
+2025-07-30 22:40:34,414 - INFO - API Response for NCP1117ST50T3G: Found Part - NCP1117ST50T3G, Datasheet URL: ''
+2025-07-30 22:40:34,414 - WARNING - No datasheet URL found for NCP1117ST50T3G. Skipping download.
+2025-07-30 22:40:34,415 - INFO - --- Processing: R5F100LEAFA#30 ---
+2025-07-30 22:40:34,416 - INFO - Sending API request for R5F100LEAFA#30
+2025-07-30 22:40:35,728 - INFO - API Response for R5F100LEAFA#30: Found Part - R5F100LEAFA#30, Datasheet URL: 'https://www.mouser.com/datasheet/2/698/r01ds0131ej0370_rl78g13-3083289.pdf'
+2025-07-30 22:40:35,728 - INFO - Using Playwright to handle download from: https://www.mouser.com/datasheet/2/698/r01ds0131ej0370_rl78g13-3083289.pdf
+2025-07-30 22:40:49,129 - INFO - Playwright captured download and saved it to E:\SelfProj\AI EDA\mouser_pdf_downloader\downloaded_pdfs\R5F100LEAFA#30.pdf
+2025-07-30 22:40:49,390 - INFO - --- Processing: 1-1734592-1 ---
+2025-07-30 22:40:49,390 - INFO - Sending API request for 1-1734592-1
+2025-07-30 22:40:50,667 - INFO - API Response for 1-1734592-1: Found Part - 1-1734592-1, Datasheet URL: 'https://www.mouser.com/catalog/specsheets/ENG_CD_1734592_C_C_1734592-6658354.pdf'
+2025-07-30 22:40:50,668 - INFO - Using Playwright to handle download from: https://www.mouser.com/catalog/specsheets/ENG_CD_1734592_C_C_1734592-6658354.pdf
+2025-07-30 22:41:22,207 - ERROR - An error occurred during Playwright PDF download for https://www.mouser.com/catalog/specsheets/ENG_CD_1734592_C_C_1734592-6658354.pdf. Reason: Timeout 30000ms exceeded while waiting for event "download"
+=========================== logs ===========================
+waiting for event "download"
+============================================================
+Traceback (most recent call last):
+  File "E:\SelfProj\AI EDA\mouser_pdf_downloader\downloader.py", line 102, in download_pdf_with_playwright
+    async with page.expect_download() as download_info:
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\SoftDev\python\Lib\site-packages\playwright\_impl\_async_base.py", line 60, in __aexit__
+    await self._event.value
+  File "H:\SoftDev\python\Lib\site-packages\playwright\_impl\_async_base.py", line 35, in value
+    return mapping.from_maybe_impl(await self._future)
+                                   ^^^^^^^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Timeout 30000ms exceeded while waiting for event "download"
+=========================== logs ===========================
+waiting for event "download"
+============================================================
+2025-07-30 22:41:22,208 - INFO - --- Processing: 0430450412 ---
+2025-07-30 22:41:22,208 - INFO - Sending API request for 0430450412
+2025-07-30 22:41:23,865 - INFO - API Response for 0430450412: Found Part - 0430450412, Datasheet URL: ''
+2025-07-30 22:41:23,866 - WARNING - No datasheet URL found for 0430450412. Skipping download.
+2025-07-30 22:41:23,866 - INFO - --- Processing: SI2302DS-T1-GE3 ---
+2025-07-30 22:41:23,867 - INFO - Sending API request for SI2302DS-T1-GE3
+2025-07-30 22:41:24,694 - WARNING - No parts found for SI2302DS-T1-GE3.
+2025-07-30 22:41:24,695 - WARNING - No datasheet URL found for SI2302DS-T1-GE3. Skipping download.
+2025-07-30 22:41:24,695 - INFO - --- Processing: NRF52832-QFAA-R ---
+2025-07-30 22:41:24,695 - INFO - Sending API request for NRF52832-QFAA-R
+2025-07-30 22:41:25,973 - INFO - API Response for NRF52832-QFAA-R: Found Part - nRF52832-QFAA-R, Datasheet URL: 'https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf'
+2025-07-30 22:41:25,974 - INFO - Using Playwright to handle download from: https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf
+2025-07-30 22:41:41,947 - INFO - Playwright captured download and saved it to E:\SelfProj\AI EDA\mouser_pdf_downloader\downloaded_pdfs\NRF52832-QFAA-R.pdf

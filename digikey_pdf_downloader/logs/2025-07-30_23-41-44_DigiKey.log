@@ -1,0 +1,4 @@
+2025-07-30 23:41:44,347 - INFO - Reading part numbers from E:\SelfProj\AI EDA\digikey_pdf_downloader\part_numbers.txt
+2025-07-30 23:41:45,407 - INFO - Requesting new access token from Digi-Key.
+2025-07-30 23:41:46,593 - ERROR - Failed to get access token: 
+2025-07-30 23:41:46,599 - ERROR - Could not obtain a valid access token. Aborting.

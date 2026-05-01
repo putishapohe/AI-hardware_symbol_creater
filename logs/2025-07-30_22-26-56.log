@@ -1,0 +1,393 @@
+2025-07-30 22:26:56,635 - INFO - --- Processing: TPS54331DDA ---
+2025-07-30 22:26:57,654 - INFO - Sending API request for TPS54331DDA to https://api.mouser.com/api/v1/search/keyword
+2025-07-30 22:26:59,102 - INFO - Received API response for TPS54331DDA:
+{
+  "Errors": [],
+  "SearchResults": {
+    "NumberOfResult": 2,
+    "Parts": [
+      {
+        "Availability": "1027 \u5e93\u5b58\u91cf",
+        "DataSheetUrl": "",
+        "Description": "\u5f00\u5173\u7a33\u538b\u5668 3.5-28Vin 3A 570kHz SD Converter A 595-TPS54331DDAR",
+        "FactoryStock": "0",
+        "ImagePath": "https://www.mouser.com/images/texasinstruments/images/ITP_TI_SO-PowerPad-8_DDA_t.jpg",
+        "Category": "\u5f00\u5173\u7a33\u538b\u5668",
+        "LeadTime": "42 \u5929\u6570",
+        "LifecycleStatus": null,
+        "Manufacturer": "Texas Instruments",
+        "ManufacturerPartNumber": "TPS54331DDA",
+        "Min": "1",
+        "Mult": "1",
+        "MouserPartNumber": "595-TPS54331DDA",
+        "ProductAttributes": [
+          {
+            "AttributeName": "\u5c01\u88c5",
+            "AttributeValue": "Tube"
+          },
+          {
+            "AttributeName": "\u6807\u51c6\u5305\u88c5\u6570\u91cf",
+            "AttributeValue": "75"
+          }
+        ],
+        "PriceBreaks": [
+          {
+            "Quantity": 1,
+            "Price": "\u00a518.6111",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 10,
+            "Price": "\u00a513.8086",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 25,
+            "Price": "\u00a511.5825",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 75,
+            "Price": "\u00a510.9158",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 300,
+            "Price": "\u00a510.509",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 525,
+            "Price": "\u00a510.17",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 3000,
+            "Price": "\u00a59.3451",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 6000,
+            "Price": "\u00a59.1869",
+            "Currency": "RMB"
+          }
+        ],
+        "AlternatePackagings": [
+          {
+            "APMfrPN": "TPS54331DDAR"
+          }
+        ],
+        "ProductDetailUrl": "https://www.mouser.cn/ProductDetail/Texas-Instruments/TPS54331DDA?qs=mNuCSSXMdBzo%2FVuLCE1BuQ%3D%3D",
+        "Reeling": false,
+        "ROHSStatus": "RoHS Compliant",
+        "SuggestedReplacement": "595-TPS54331DDAR",
+        "MultiSimBlue": 0,
+        "UnitWeightKg": {
+          "UnitWeight": 7.06e-05
+        },
+        "AvailabilityInStock": "1027",
+        "AvailabilityOnOrder": [],
+        "InfoMessages": [],
+        "SurchargeMessages": null,
+        "ProductCompliance": [
+          {
+            "ComplianceName": "CNHTS",
+            "ComplianceValue": "8542399000"
+          },
+          {
+            "ComplianceName": "CAHTS",
+            "ComplianceValue": "8542390000"
+          },
+          {
+            "ComplianceName": "USHTS",
+            "ComplianceValue": "8542390070"
+          },
+          {
+            "ComplianceName": "JPHTS",
+            "ComplianceValue": "854239099"
+          },
+          {
+            "ComplianceName": "TARIC",
+            "ComplianceValue": "8542399000"
+          },
+          {
+            "ComplianceName": "MXHTS",
+            "ComplianceValue": "8542399999"
+          },
+          {
+            "ComplianceName": "ECCN",
+            "ComplianceValue": "EAR99"
+          }
+        ]
+      }
+    ]
+  }
+}
+2025-07-30 22:26:59,104 - WARNING - No datasheet URL for TPS54331DDA in API response.
+2025-07-30 22:26:59,110 - INFO - --- Processing: STM32F407VGT6 ---
+2025-07-30 22:27:00,057 - INFO - Sending API request for STM32F407VGT6 to https://api.mouser.com/api/v1/search/keyword
+2025-07-30 22:27:01,212 - INFO - Received API response for STM32F407VGT6:
+{
+  "Errors": [],
+  "SearchResults": {
+    "NumberOfResult": 6,
+    "Parts": [
+      {
+        "Availability": "1050 \u5e93\u5b58\u91cf",
+        "DataSheetUrl": "",
+        "Description": "ARM\u5fae\u63a7\u5236\u5668 - MCU ARM M4 1024 FLASH 168 Mhz 192kB SRAM",
+        "FactoryStock": "0",
+        "ImagePath": "https://www.mouser.com/images/mouserelectronics/images/LQFP_100_t.jpg",
+        "Category": "ARM\u5fae\u63a7\u5236\u5668 - MCU",
+        "LeadTime": "105 \u5929\u6570",
+        "LifecycleStatus": null,
+        "Manufacturer": "STMicroelectronics",
+        "ManufacturerPartNumber": "STM32F407VGT6",
+        "Min": "1",
+        "Mult": "1",
+        "MouserPartNumber": "511-STM32F407VGT6",
+        "ProductAttributes": [
+          {
+            "AttributeName": "\u5c01\u88c5",
+            "AttributeValue": "Tray"
+          },
+          {
+            "AttributeName": "\u6807\u51c6\u5305\u88c5\u6570\u91cf",
+            "AttributeValue": "540"
+          }
+        ],
+        "PriceBreaks": [
+          {
+            "Quantity": 1,
+            "Price": "\u00a5103.6436",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 10,
+            "Price": "\u00a576.1846",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 25,
+            "Price": "\u00a570.3086",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 250,
+            "Price": "\u00a565.5061",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 540,
+            "Price": "\u00a563.7772",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 1080,
+            "Price": "\u00a562.2856",
+            "Currency": "RMB"
+          }
+        ],
+        "AlternatePackagings": [
+          {
+            "APMfrPN": "STM32F407VGT6TR"
+          }
+        ],
+        "ProductDetailUrl": "https://www.mouser.cn/ProductDetail/STMicroelectronics/STM32F407VGT6?qs=Z8%252BeY1k3TIKAEQqwbO%2FOzA%3D%3D",
+        "Reeling": false,
+        "ROHSStatus": "RoHS Compliant",
+        "SuggestedReplacement": "",
+        "MultiSimBlue": 0,
+        "UnitWeightKg": {
+          "UnitWeight": 0.0013
+        },
+        "AvailabilityInStock": "1050",
+        "AvailabilityOnOrder": [
+          {
+            "Quantity": 2690,
+            "Date": "2025-10-08T00:00:00"
+          }
+        ],
+        "InfoMessages": [],
+        "SurchargeMessages": null,
+        "ProductCompliance": [
+          {
+            "ComplianceName": "CNHTS",
+            "ComplianceValue": "8542319092"
+          },
+          {
+            "ComplianceName": "CAHTS",
+            "ComplianceValue": "8542310000"
+          },
+          {
+            "ComplianceName": "USHTS",
+            "ComplianceValue": "8542310025"
+          },
+          {
+            "ComplianceName": "JPHTS",
+            "ComplianceValue": "854231039"
+          },
+          {
+            "ComplianceName": "KRHTS",
+            "ComplianceValue": "8542311000"
+          },
+          {
+            "ComplianceName": "TARIC",
+            "ComplianceValue": "8542319000"
+          },
+          {
+            "ComplianceName": "MXHTS",
+            "ComplianceValue": "8542310302"
+          },
+          {
+            "ComplianceName": "ECCN",
+            "ComplianceValue": "3A991.a.2"
+          }
+        ]
+      }
+    ]
+  }
+}
+2025-07-30 22:27:01,212 - WARNING - No datasheet URL for STM32F407VGT6 in API response.
+2025-07-30 22:27:01,220 - INFO - --- Processing: NRF52832-QFAA-R ---
+2025-07-30 22:27:02,145 - INFO - Sending API request for NRF52832-QFAA-R to https://api.mouser.com/api/v1/search/keyword
+2025-07-30 22:27:03,701 - INFO - Received API response for NRF52832-QFAA-R:
+{
+  "Errors": [],
+  "SearchResults": {
+    "NumberOfResult": 3,
+    "Parts": [
+      {
+        "Availability": "29237 \u5e93\u5b58\u91cf",
+        "DataSheetUrl": "https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf",
+        "Description": "RF\u7247\u4e0a\u7cfb\u7edf - SoC Multiprotocol Bluetooth Smart/ANT/2.4GHz SoC",
+        "FactoryStock": "0",
+        "ImagePath": "https://www.mouser.com/images/mouserelectronics/images/ITP_QFN_48_new_t.jpg",
+        "Category": "RF\u7247\u4e0a\u7cfb\u7edf - SoC",
+        "LeadTime": "113 \u5929\u6570",
+        "LifecycleStatus": null,
+        "Manufacturer": "Nordic Semiconductor",
+        "ManufacturerPartNumber": "nRF52832-QFAA-R",
+        "Min": "1",
+        "Mult": "1",
+        "MouserPartNumber": "949-NRF52832-QFAA-R",
+        "ProductAttributes": [
+          {
+            "AttributeName": "\u5c01\u88c5",
+            "AttributeValue": "Reel"
+          },
+          {
+            "AttributeName": "\u5c01\u88c5",
+            "AttributeValue": "Cut Tape"
+          },
+          {
+            "AttributeName": "\u5c01\u88c5",
+            "AttributeValue": "MouseReel",
+            "AttributeCost": "\u00a515.00 MouseReel\u2122\u8d39\u5c06\u88ab\u52a0\u4e0a\u5e76\u5728\u8d2d\u7269\u8f66\u8ba1\u7b97\u3002\u6240\u6709MouseReel\u2122\u8ba2\u5355\u5747\u4e0d\u53ef\u64a4\u6d88\u548c\u9000\u56de\u3002"
+          },
+          {
+            "AttributeName": "\u6807\u51c6\u5305\u88c5\u6570\u91cf",
+            "AttributeValue": "3000"
+          }
+        ],
+        "PriceBreaks": [
+          {
+            "Quantity": 1,
+            "Price": "\u00a528.702",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 1000,
+            "Price": "\u00a524.4871",
+            "Currency": "RMB"
+          },
+          {
+            "Quantity": 3000,
+            "Price": "\u00a524.4871",
+            "Currency": "RMB"
+          }
+        ],
+        "AlternatePackagings": [
+          {
+            "APMfrPN": "nRF52832-QFAA-T"
+          },
+          {
+            "APMfrPN": " nRF52832-QFAA-R7"
+          }
+        ],
+        "ProductDetailUrl": "https://www.mouser.cn/ProductDetail/Nordic-Semiconductor/nRF52832-QFAA-R?qs=X3Oj%252BjuKOOLm0FWmA%252BRsrg%3D%3D",
+        "Reeling": true,
+        "ROHSStatus": "RoHS Compliant",
+        "SuggestedReplacement": "949-NRF52832-QFAA-R7",
+        "MultiSimBlue": 0,
+        "UnitWeightKg": {
+          "UnitWeight": 0.0014305
+        },
+        "AvailabilityInStock": "29237",
+        "AvailabilityOnOrder": [],
+        "InfoMessages": [],
+        "SurchargeMessages": null,
+        "ProductCompliance": [
+          {
+            "ComplianceName": "CNHTS",
+            "ComplianceValue": "8542319090"
+          },
+          {
+            "ComplianceName": "CAHTS",
+            "ComplianceValue": "8542310000"
+          },
+          {
+            "ComplianceName": "USHTS",
+            "ComplianceValue": "8542390090"
+          },
+          {
+            "ComplianceName": "MXHTS",
+            "ComplianceValue": "8542399999"
+          },
+          {
+            "ComplianceName": "ECCN",
+            "ComplianceValue": "5A992.C"
+          }
+        ]
+      }
+    ]
+  }
+}
+2025-07-30 22:27:03,702 - INFO - Found datasheet URL for NRF52832-QFAA-R: https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf
+2025-07-30 22:27:03,709 - INFO - Using Playwright to handle potential dynamic content at: https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf
+2025-07-30 22:27:09,250 - ERROR - An error occurred during Playwright PDF download for https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf. Reason: Page.goto: net::ERR_ABORTED at https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf
+Call log:
+  - navigating to "https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf", waiting until "load"
+Traceback (most recent call last):
+  File "E:\SelfProj\AI EDA\mouser_pdf_downloader\downloader.py", line 111, in download_pdf_with_playwright
+    page.goto(url, timeout=60000)
+  File "H:\SoftDev\python\Lib\site-packages\playwright\sync_api\_generated.py", line 9019, in goto
+    self._sync(
+  File "H:\SoftDev\python\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "H:\SoftDev\python\Lib\site-packages\playwright\_impl\_page.py", line 556, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\SoftDev\python\Lib\site-packages\playwright\_impl\_frame.py", line 153, in goto
+    await self._channel.send(
+  File "H:\SoftDev\python\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\SoftDev\python\Lib\site-packages\playwright\_impl\_connection.py", line 558, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_ABORTED at https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf
+Call log:
+  - navigating to "https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf", waiting until "load"
+
+2025-07-30 22:27:09,253 - INFO - --- Processing: NON_EXISTENT_PART_12345 ---
+2025-07-30 22:27:10,186 - INFO - Sending API request for NON_EXISTENT_PART_12345 to https://api.mouser.com/api/v1/search/keyword
+2025-07-30 22:27:11,290 - INFO - Received API response for NON_EXISTENT_PART_12345:
+{
+  "Errors": [],
+  "SearchResults": {
+    "NumberOfResult": 0,
+    "Parts": []
+  }
+}
+2025-07-30 22:27:11,291 - WARNING - No parts found for NON_EXISTENT_PART_12345.

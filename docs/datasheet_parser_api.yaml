@@ -1,0 +1,105 @@
+openapi: 3.0.0
+info:
+  title: Datasheet Parser Service API
+  description: API for parsing electronic component datasheets (PDFs) and extracting structured information.
+  version: 1.0.0
+
+
+paths:
+  /v1/parse/datasheet:
+    post:
+      summary: Submit a datasheet for parsing
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                source_type:
+                  type: string
+                  enum: [url, file_upload]
+                  description: The source of the datasheet.
+                source_value:
+                  type: string
+                  description: The URL of the PDF or a reference to the uploaded file.
+                mpn:
+                  type: string
+                  description: (Optional) Manufacturer Part Number for cross-checking.
+      responses:
+        '200':
+          description: Successfully parsed the datasheet.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Component'
+        '400':
+          description: Invalid request body.
+        '500':
+          description: Internal server error during parsing.
+
+
+components:
+  schemas:
+    Component:
+      type: object
+      properties:
+        schema_version:
+          type: string
+          example: "1.0"
+        mpn:
+          type: string
+          example: "TPS54331DDA"
+        manufacturer:
+          type: string
+          example: "Texas Instruments"
+        description:
+          type: string
+          example: "3.5V to 28V Input, 3A Synchronous Step-Down Converter"
+        pins:
+          type: array
+          items:
+            $ref: '#/components/schemas/Pin'
+        footprint:
+          $ref: '#/components/schemas/Footprint'
+
+
+    Pin:
+      type: object
+      properties:
+        number:
+          type: string
+        name:
+          type: string
+        electrical_type:
+          type: string
+
+
+    Footprint:
+      type: object
+      properties:
+        type:
+          type: string
+          enum: [smd, tht]
+        pads:
+          type: array
+          items:
+            $ref: '#/components/schemas/Pad'
+
+
+    Pad:
+      type: object
+      properties:
+        number:
+          type: string
+        shape:
+          type: string
+          enum: [rectangle, circle, oval]
+        x:
+          type: number
+        y:
+          type: number
+        width:
+          type: number
+        height:
+          type: number

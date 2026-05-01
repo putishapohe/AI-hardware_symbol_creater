@@ -1,0 +1,39 @@
+2025-07-30 22:31:23,252 - INFO - --- Processing: TPS54331DDA ---
+2025-07-30 22:31:23,253 - INFO - Sending API request for TPS54331DDA
+2025-07-30 22:31:25,342 - INFO - Received API response for TPS54331DDA
+2025-07-30 22:31:25,343 - WARNING - No datasheet URL for TPS54331DDA in API response.
+2025-07-30 22:31:25,343 - INFO - --- Processing: STM32F407VGT6 ---
+2025-07-30 22:31:25,343 - INFO - Sending API request for STM32F407VGT6
+2025-07-30 22:31:26,280 - INFO - Received API response for STM32F407VGT6
+2025-07-30 22:31:26,281 - WARNING - No datasheet URL for STM32F407VGT6 in API response.
+2025-07-30 22:31:26,282 - INFO - --- Processing: NRF52832-QFAA-R ---
+2025-07-30 22:31:26,283 - INFO - Sending API request for NRF52832-QFAA-R
+2025-07-30 22:31:27,292 - INFO - Received API response for NRF52832-QFAA-R
+2025-07-30 22:31:27,293 - INFO - Found datasheet URL for NRF52832-QFAA-R: https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf
+2025-07-30 22:31:27,293 - INFO - Using Playwright to handle download from: https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf
+2025-07-30 22:31:31,284 - ERROR - An error occurred during Playwright PDF download for https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf. Reason: Page.goto: net::ERR_ABORTED at https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf
+Call log:
+  - navigating to "https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf", waiting until "load"
+Traceback (most recent call last):
+  File "E:\SelfProj\AI EDA\mouser_pdf_downloader\downloader.py", line 115, in download_pdf_with_playwright
+    await page.goto(url, timeout=60000)
+  File "H:\SoftDev\python\Lib\site-packages\playwright\async_api\_generated.py", line 8992, in goto
+    await self._impl_obj.goto(
+  File "H:\SoftDev\python\Lib\site-packages\playwright\_impl\_page.py", line 556, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\SoftDev\python\Lib\site-packages\playwright\_impl\_frame.py", line 153, in goto
+    await self._channel.send(
+  File "H:\SoftDev\python\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\SoftDev\python\Lib\site-packages\playwright\_impl\_connection.py", line 558, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_ABORTED at https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf
+Call log:
+  - navigating to "https://www.mouser.com/datasheet/2/297/nRF52832_PS_v1.3-1117956.pdf", waiting until "load"
+
+2025-07-30 22:31:31,285 - INFO - --- Processing: NON_EXISTENT_PART_12345 ---
+2025-07-30 22:31:31,286 - INFO - Sending API request for NON_EXISTENT_PART_12345
+2025-07-30 22:31:31,827 - INFO - Received API response for NON_EXISTENT_PART_12345
+2025-07-30 22:31:31,827 - WARNING - No parts found for NON_EXISTENT_PART_12345.
